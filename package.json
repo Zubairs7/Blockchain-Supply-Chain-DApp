@@ -5,8 +5,10 @@
   "scripts": {
     "test": "hardhat test",
     "deploy": "hardhat run scripts/deploy.js --network ganache",
+    "deploy:hardhat": "hardhat run scripts/deploy.js --network hardhat",
     "deploy:local": "hardhat run scripts/deploy.js --network localhost",
-    "compile": "hardhat compile"
+    "compile": "hardhat compile",
+    "node": "hardhat node"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
